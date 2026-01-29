@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Booking & Rules</title>
+    <style>
+        :root { --primary-red: #c62828; --primary-green: #2e7d32; --bg-gray: #fdfdfd; }
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #eceff1; padding: 15px; color: #333; }
+        .form-card { max-width: 700px; background: #fff; margin: 0 auto; border-radius: 15px; overflow: hidden; box-shadow: 0 8px 25px rgba(0,0,0,0.1); }
+        .header { background: #37474f; color: white; padding: 25px; text-align: center; }
+        .section { padding: 25px; border-bottom: 1px solid #eee; }
+        h3 { color: #37474f; border-left: 5px solid var(--primary-green); padding-left: 10px; margin-bottom: 20px; }
+        
+        /* শর্তাবলীর স্টাইল */
+        .rules-list { padding-left: 20px; font-size: 14px; }
+        .rules-list li { margin-bottom: 12px; }
+        .urgent-rule { color: var(--primary-red); font-weight: bold; background: #ffebee; padding: 10px; border-radius: 5px; border-left: 4px solid var(--primary-red); }
+        .friendship-rule { background: #e8f5e9; padding: 10px; border-radius: 5px; border-left: 4px solid var(--primary-green); font-weight: 500; }
+
+        /* ইনপুট স্টাইল */
+        .form-group { margin-bottom: 15px; }
+        label { display: block; font-weight: 600; margin-bottom: 8px; font-size: 14px; }
+        input[type="text"], input[type="tel"], select { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; box-sizing: border-box; background: #fafafa; }
+        
+        .checkbox-item { display: flex; align-items: flex-start; gap: 10px; margin-top: 20px; cursor: pointer; background: #fffde7; padding: 15px; border-radius: 8px; border: 1px solid #fff9c4; }
+        .checkbox-item input { width: 22px; height: 22px; cursor: pointer; }
+
+        button { width: 100%; padding: 18px; background: var(--primary-green); color: white; border: none; border-radius: 10px; font-size: 18px; font-weight: bold; cursor: pointer; transition: 0.3s; margin-top: 20px; }
+        button:hover { background: #1b5e20; }
+        button:disabled { background: #bdc3c7; cursor: not-allowed; }
+    </style>
+</head>
+<body>
+
+<div class="form-card">
+    <div class="header">
+        <h2>নিবন্ধন ও চূড়ান্ত শর্তাবলী</h2>
+        <p>শ্রীমঙ্গল ভ্রমণ ২০২৬</p>
+    </div>
+
+    <div class="section">
+    <h3>📜 বিস্তারিত ভ্রমণ বিধিমালা ও শর্তাবলী</h3>
+    <ul class="rules-list">
+        <li class="urgent-rule">🚫 <strong>শূন্য সহনশীলতা (Zero Tolerance):</strong> যেকোনো প্রকার মাদকদ্রব্য, অ্যালকোহল বা অবৈধ নেশাজাতীয় দ্রব্য বহন, সেবন বা কারবার সম্পূর্ণ নিষিদ্ধ। এর ব্যত্যয় ঘটলে সংশ্লিষ্ট ব্যক্তিকে তাৎক্ষণিক সফর থেকে বিরত রাখা হবে এবং তিনি কোনো টাকা ফেরত পাবেন না।</li>
+        
+        <li class="urgent-rule">⚠️ <strong>ব্যক্তিগত ঝুঁকি:</strong> ভ্রমণ চলাকালীন নিজের কোনো ভুল সিদ্ধান্ত, অসতর্কতা বা হঠকারিতার কারণে শারীরিক আঘাত, দুর্ঘটনা বা আইনি জটিলতায় পড়লে তার দায়ভার একান্তই ওই ব্যক্তির। গ্রুপের অন্য কোনো সদস্য বা আয়োজক এর জন্য আইনত বা সামাজিকভাবে দায়ী থাকবে না।</li>
+
+        <li>🏠 <strong>পারিবারিক অনুমতি:</strong> প্রত্যেককে নিজ নিজ পরিবারকে জানিয়ে ট্যুরে আসতে হবে। নিরাপত্তার স্বার্থে আপনার পরিবারের কাছে আমাদের ট্যুর মেম্বারদের অন্তত একজনের সচল মোবাইল নম্বর দিয়ে আসবেন এবং আপনার ফরমেও অভিভাবকের নম্বর নিশ্চিত করবেন।</li>
+
+        <li>🎒 <strong>স্মার্ট প্যাকিং:</strong> নিজের প্রয়োজনীয় কাপড়, ওষুধ, চার্জার ইত্যাদি একটি নির্দিষ্ট ও বহনযোগ্য ব্যাগে গুছিয়ে রাখতে হবে। নিজের মালামাল খোঁজাখুঁজির জন্য অন্যদের সময় নষ্ট করা যাবে না। মূল্যবান জিনিস (টাকা, মোবাইল, ক্যামেরা) নিজ দায়িত্বে রাখতে হবে।</li>
+
+        <li>🤝 <strong>ঐক্যবদ্ধ সিদ্ধান্ত:</strong> আমরা সবাই বন্ধু হিসেবে যাচ্ছি, তাই প্রতিটি পদক্ষেপ (যেমন: কখন বের হবো, কোথায় খাবো) সবার আলোচনার ভিত্তিতে ঠিক হবে। ব্যক্তিগত কোনো জেদ বা আলাদাভাবে কোথাও যাওয়া গ্রহণযোগ্য নয়।</li>
+
+        <li>🥗 <strong>খাবার ব্যবস্থাপনা:</strong> আমাদের একটি নির্দিষ্ট বাজেট থাকবে। সবার সম্মতিতে মেনু অর্ডার করা হবে। যদি নির্দিষ্ট মেনু কারো স্বাস্থ্যের সাথে না মেলে, তবে তিনি ওই বাজেটের সমপরিমাণ অন্য কোনো খাবার অর্ডার করতে পারবেন। বাড়তি দাম হলে তা নিজ থেকে বহন করতে হবে।</li>
+
+        <li>💰 <strong>কমন ফান্ড:</strong> আপনার দেওয়া ৩,০০০/- টাকা শুধুমাত্র যাতায়াত, রিসোর্ট, জিপ ভাড়া এবং নির্ধারিত খাবারের জন্য। ব্যক্তিগত কেনাকাটা, ফ্যামিলির জন্য গিফট বা বাড়তি নাস্তার খরচ নিজের পকেট থেকে বহন করতে হবে।</li>
+
+        <li class="friendship-rule">💶 <strong>জরুরি ব্যাকআপ:</strong> প্রত্যেকে অন্তত ৫০০/- টাকা অতিরিক্ত ক্যাশ সাথে রাখবেন। যদি কোনো অনাকাঙ্ক্ষিত খরচ বা বাজেট শর্ট পড়ে, তবে তা দিয়ে আমরা পরিস্থিতি সামাল দেব। ট্যুর শেষে টাকা অবশিষ্ট থাকলে তা সবার মাঝে সমানভাবে বিলিয়ে দেওয়া হবে অথবা সবাই মিলে একটি সমাপনী ভোজ (Party) করা হবে।</li>
+
+        <li class="friendship-rule">👬 <strong>সংকট মোচন:</strong> যদি ট্যুর চলাকালীন কোনো বন্ধুর হঠাৎ টাকার অভাব হয়, তবে আমরা তাকে একা ফেলে দেব না। সবাই মিলে সামর্থ্য অনুযায়ী তাকে সাহায্য করার সর্বোচ্চ চেষ্টা করবো।</li>
+    </ul>
+</div>
+
+    <div class="section">
+        <h3>📝 আপনার তথ্য দিন</h3>
+        <form id="bookingForm" action="https://formspree.io/f/your_id" method="POST">
+            
+            <div class="form-group">
+                <label>আপনার পূর্ণ নাম:</label>
+                <input type="text" name="FullName" placeholder="যেমন: আব্দুল্লাহ আল মামুন" required>
+            </div>
+
+            <div class="form-group">
+                <label>আপনার মোবাইল নম্বর:</label>
+                <input type="tel" name="MyPhone" placeholder="০১৭XXXXXXXX" required>
+            </div>
+
+            <div class="form-group">
+                <label>বাবা অথবা মায়ের মোবাইল নম্বর (জরুরি):</label>
+                <input type="tel" name="ParentPhone" placeholder="০১৯XXXXXXXX" required>
+            </div>
+
+            <div class="form-group">
+                <label>বুকিং মানি (৩০০/-) প্রদানের মাধ্যম:</label>
+                <select name="PaymentMethod" required>
+                    <option value="">সিলেক্ট করুন</option>
+                    <option value="Bkash">বিকাশ</option>
+                    <option value="Nagad">নগদ</option>
+                    <option value="Rocket">রকেট</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>ট্রানজেকশন আইডি (Transaction ID):</label>
+                <input type="text" name="TrxID" placeholder="Ex: AX56RT99" required>
+            </div>
+
+            <label class="checkbox-item">
+                <input type="checkbox" id="finalAgree" required>
+                <span>আমি উপরের সকল নিয়ম ও শর্তাবলী গুরুত্বের সাথে পড়েছি এবং মেনে চলতে বাধ্য থাকবো।</span>
+            </label>
+
+            <button type="submit" id="submitBtn" disabled>বুকিং নিশ্চিত করুন ✅</button>
+        </form>
+    </div>
+</div>
+
+<script>
+    const checkbox = document.getElementById('finalAgree');
+    const submitBtn = document.getElementById('submitBtn');
+
+    checkbox.addEventListener('change', function() {
+        submitBtn.disabled = !this.checked;
+    });
+</script>
+
+</body>
+</html>
